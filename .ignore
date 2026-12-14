@@ -1,0 +1,61 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Pakiety i buildy
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# ===== Środowiska wirtualne =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== Sekrety i konfiguracja lokalna =====
+.env
+.env.*
+!.env.example
+local_settings.py
+*.pem
+*.key
+
+# ===== Django =====
+db.sqlite3
+db.sqlite3-journal
+*.log
+/media/
+/staticfiles/
+/static_root/
+
+# ===== Testy i narzędzia =====
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Edytory =====
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# ===== System =====
+.DS_Store
+Thumbs.db
+.directory
